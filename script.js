@@ -1,5 +1,3 @@
-// Ganti data berikut dengan identitas anggota kelompok yang sebenarnya.
-// Untuk menambah anggota, salin satu objek dan ubah datanya.
 const members = [
   { name: "Galuh Maharani", nim: "103112400230", className: "Kelas IF-12-06", initials: "GM" },
   { name: "Dina Nadhyfa", nim: "103112430052", className: "Kelas IF-12-06", initials: "DN" },
