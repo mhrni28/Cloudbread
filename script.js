@@ -1,9 +1,10 @@
 // Ganti data berikut dengan identitas anggota kelompok yang sebenarnya.
 // Untuk menambah anggota, salin satu objek dan ubah datanya.
 const members = [
-  { name: "Dina Nadhyfa", nim: "103112430052", className: "Kelas IF-12-06", initials: "A1" },
-  { name: "Aisyah Ahmad", nim: "103112430106", className: "Kelas IF-12-06", initials: "A2" },
-  { name: "Ayu Setyaning Tyas", nim: "103112430119", className: "Kelas IF-12-06", initials: "A3" }
+  { name: "Galuh Maharani", nim: "103112400230", className: "Kelas IF-12-06", initials: "GM" },
+  { name: "Dina Nadhyfa", nim: "103112430052", className: "Kelas IF-12-06", initials: "DN" },
+  { name: "Aisyah Ahmad", nim: "103112430106", className: "Kelas IF-12-06", initials: "AA" },
+  { name: "Ayu Setyaning Tyas", nim: "103112430119", className: "Kelas IF-12-06", initials: "AT" }
 ];
 
 const list = document.getElementById("member-list");
